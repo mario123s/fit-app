@@ -1,0 +1,44 @@
+name: fitness_tracker
+description: Aplicación moderna de seguimiento de actividad física
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Components
+  cupertino_icons: ^1.0.6
+
+  # Base de datos local
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # HTTP para sincronización con la nube
+  http: ^1.1.0
+
+  # Formateo de fechas
+  intl: ^0.18.1
+
+  # Gráficos
+  fl_chart: ^0.65.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Descomentar si quieres añadir fuentes personalizadas
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: fonts/Poppins-Regular.ttf
+  #       - asset: fonts/Poppins-Bold.ttf
+  #         weight: 700
